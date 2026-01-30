@@ -95,7 +95,7 @@
 // Sorting & Searching
 
 document.addEventListener("DOMContentLoaded", async () => {
-  // const API_URL = "https://api.github.com/users";
+  const API_URL = "https://api.github.com/users";
   
   const fetchData = async () => {
     // exception handling
